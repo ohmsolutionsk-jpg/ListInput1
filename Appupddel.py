@@ -1,0 +1,16 @@
+x=['a',888,2.333,"Ajith"]
+print("The List x Items are:",x)
+print("The Index of x List x[0] is:",x[0])
+print("The Index of x List x[1] is:",x[1])
+print("The Index of x List x[2] is:",x[2])
+print("The Index of x List x[3] is:",x[3])
+x.append("Esther")
+print("After Appending the name Esther in the List x is:",x)
+x.insert(0,15)
+print("After inserting 15 value at position zero is:",x)
+x[0]=11
+print("The value of x[0] value 15 is replaced by 11 is:",x)
+x.pop()
+print("the last element is popped is:",x)
+x.pop(3)
+print("The 3rd place value is popped is:",x)
